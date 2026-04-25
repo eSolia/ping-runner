@@ -22,17 +22,5 @@
       "rssUrl": "https://blog.esolia.pro/feed.ja.xml"
     },
     "webSubHubUrl": "https://pubsubhubbub.appspot.com/publish"
-  },
-  {
-    "id": "cogley-jp",
-    "host": "cogley.jp",
-    "feedUrl": "https://cogley.jp/feed.json",
-    "indexNowKeyEnv": "INDEXNOW_API_COGLEYBLOG_1",
-    "pingOMatic": {
-      "title": "blog Cogley",
-      "blogUrl": "https://cogley.jp",
-      "rssUrl": "https://cogley.jp/feed.xml"
-    },
-    "webSubHubUrl": "https://pubsubhubbub.appspot.com/publish"
   }
 ]
